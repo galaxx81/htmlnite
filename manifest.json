@@ -1,0 +1,11 @@
+{
+  "name": "HTML'NITE!🔫",
+  "short_name": "HTML'NITE!",
+  "description": "3D Battle Royale прямо в браузере",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b1d3a",
+  "theme_color": "#0b1d3a"
+}
